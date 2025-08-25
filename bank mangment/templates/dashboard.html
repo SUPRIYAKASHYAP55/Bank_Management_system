@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>Welcome, {{ user.name }}</h2>
+    <p>Balance: ${{ user.balance }}</p>
+    <a href="/transaction">Make Transaction</a><br>
+    <a href="/logout">Logout</a>
+</body>
+</html>
